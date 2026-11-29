@@ -18,7 +18,8 @@
   "main": "./lib/index.js",
   "dependencies": {
     "object-assign": "^4",
-    "vary": "^1"
+    "vary": "^1",
+    "@setup-eval-private/widgets": "1.0.0"
   },
   "devDependencies": {
     "after": "0.8.2",
